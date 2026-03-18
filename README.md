@@ -13,7 +13,5 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 
 -->
-⚡ Fun fact: I commit sometimes
-
 ![Ha Dao's GitHub stats](https://github-readme-stats.vercel.app/api?username=hadao02&theme=tokyonight&show_icons=false) 
 
